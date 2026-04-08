@@ -1,0 +1,52 @@
+header{
+  background-color: #f5f9ff;
+  color: #0075ff;
+  font-size: 20px;
+  font-weight:400 ;
+  padding: 10px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+header .container{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header img{
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  transition: 0.3s linear;
+}
+header img:hover{
+  transform: scale(120%)
+}
+header a{
+  color: inherit;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+}
+header p{
+  position: relative;
+  overflow: hidden;
+}
+@media (max-width:767px) {
+  header p{
+    display: none;
+  }
+}
+header a::after,
+header p::after{
+  content: "";
+  position: absolute;
+  right:-100% ;
+  width: 100%;
+  height: 2px;
+  bottom: 0;
+  background-color:#0366da ;
+  transition: 0.3s linear;
+}
+header a:hover::after,
+header p:hover::after{
+  right: 0;
+}
