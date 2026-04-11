@@ -120,3 +120,106 @@ background-color: rgba(0,0,0,0.7);
   font-weight: 800;
   font-size: 17px;
 }
+#calculateSection {
+  padding: 80px 0;
+  background: #f5f9ff;
+}
+
+.calculate-card {
+  max-width: 600px;
+  margin: auto;
+  padding: 30px;
+  border-radius: 16px;
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 30px rgba(0, 117, 255, 0.15);
+}
+
+#calculateSection h2 {
+  text-align: center;
+  margin:0 auto 30px;
+  color: #0075ff;
+  width: fit-content;
+  position: relative;
+}
+#calculateSection h2::before,
+#calculateSection h2::after{
+  content: "";
+  position: absolute;
+  width: 50%;
+  height: 2px;
+  background-color: #0366da;
+}
+#calculateSection h2::before{
+  left: 0;
+  top:-5px;
+}
+#calculateSection h2::after{
+  right: 0;
+  bottom:-5px;
+}
+.input-group {
+  margin-bottom: 20px;
+}
+
+.input-group input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  padding: 10px;
+  font-size: 16px;
+  background: transparent;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-bottom: 2px solid #0075ff;
+}
+
+
+.calculate-btn {
+  font-size: 16px;
+  width: 100%;
+  padding: 12px;
+  background: #0075ff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.calculate-btn:hover {
+  background: #005fcc;
+  transform: scale(1.03);
+}
+.select-group select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: transparent;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.select-group select:focus {
+  outline: none;
+  border-color: #0075ff;
+}
+.result{
+  margin-top: 20px;
+  font-size: 16px;
+  text-align: center;
+}
+.result p{
+  margin-bottom: 10px;
+  font-weight: 800;
+  transform: translateY(90px);
+  animation: fadeUp 1s forwards;
+}
+.result span{
+  font-weight: 400;
+  color:#0075ff;
+  font-size: 18px;
+}
