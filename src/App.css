@@ -56,69 +56,98 @@ header p:hover::after{
   right: 0;
 }
 .landing{
-  position: relative;
-  padding: 50px 0;
-  height: calc(100vh - 80px);
-  background-image:url("./assets/vote.jpg") ;
-  background-size: cover;
-  background-position: bottom;
+  height: calc(100vh - 80px);  
   display: flex;
-  justify-content: center;
-  align-items: center;
   text-align: center;
   /* background-attachment: fixed; */
 }
-.landing::after{
+@media(max-width:767px){
+  .landing{
+    flex-direction: column;
+  }
+}
+.landing .content{
+  background: linear-gradient(135deg,blue, #0366da, #0075ff, #005fcc);
+  height: 100%;
+  width: 50%;
+  padding: 100px 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.landing .img{
+  position: relative;
+  height: inherit;
+  width: 50%;
+  background-image:url("./assets/Nablus\ industrial\ school\ icon.jpeg") ;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+@media(max-width:767px){
+  .landing .content{
+    padding: 30px 15px;
+    order: -2;
+    width: 100%;
+    height: auto;
+  }
+  .landing .img{
+    width: 100%;
+  }
+}
+.landing .img::after{
 content: "";
 position: absolute;
 left: 0;
 top: 0;
 width: 100%;
 height: 100%;
-background-color: rgba(0,0,0,0.7);
-}
-.landing .container{
-  position: relative;
-  z-index: 1000;
-  opacity: 0;
-  transform: translateY(70px);
-  animation: fadeUp 1s forwards;
-}
-@keyframes fadeUp {
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+background-color: rgba(0,0,0,0.3);
 }
 .landing h1{
-  color: #0075ff;
+  color: white;
   font-size: 40px;
 }
-@media (max-width:480px) {
-  .landing h1{
-    font-size: 30px;
-  }
-}
 .landing p{
-  margin: 30px 0 40px;
+  margin: 30px auto 20px;
   color: white;
-  line-height: 1.6;
+  line-height: 1.5;
+  font-size: 18px;
+}
+@media (max-width:767px) {
+  .landing h1{
+    font-size: 24px;
+  }
+  .landing p{
+    font-size: 15px;
+    margin: 25px auto;
+    max-width: 360px;
+  }
 }
 .landing a{
   text-decoration: none;
   padding: 10px 15px;
-  background-color: #0075ff;
+  background: transparent;
+  border: 2px solid white;
   color: white;
   border-radius: 13px;
   transition: 0.3s linear;
 }
 .landing a:hover{
   transform: scale(1.05);
-  background-color: #0366da;
-}
+  background: white;
+  color: #0075ff;}
 .landing span{
   font-weight: 800;
   font-size: 17px;
+}
+.landing h1,
+.landing p,
+.landing a{
+  transform: translateY(100px);
+  animation: fadeUp 1s forwards;
+  opacity: 0;
 }
 #calculateSection {
   padding: 80px 0;
@@ -291,4 +320,10 @@ footer {
   color: #dbeafe;
   border-top: 1px solid rgba(255,255,255,0.2);
   padding-top: 15px;
+}
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
